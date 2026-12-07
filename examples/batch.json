@@ -1,0 +1,5 @@
+{
+  "source": "release/1.4",
+  "targets": ["main"],
+  "repositories": ["catalog", "checkout", "receipts"]
+}
